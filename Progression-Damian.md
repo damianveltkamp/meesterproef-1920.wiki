@@ -1,0 +1,1 @@
+Here i will document my progression for the meesterproef course, i promise.
