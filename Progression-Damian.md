@@ -19,3 +19,5 @@ Today we needed to make a user scenario a design and add gulp to the boilerplate
 * come up with a look and feel
 * making wireflowish structure
 * making the first version of the design
+
+![home-v1](https://user-images.githubusercontent.com/19706066/83003888-3c9b8480-a00f-11ea-84da-97cdcb47d0fd.png)
