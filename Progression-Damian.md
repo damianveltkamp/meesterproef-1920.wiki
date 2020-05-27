@@ -12,4 +12,10 @@ Today we had a meeting with voorhoede, they pitched the project and gave us the 
 * discuss code conventions and best practises with Leroy
 * setup boilerplate
 
+# Tuesday
+Today we needed to make a user scenario a design and add gulp to the boilerplate. We also got feedback on our debrief so we had to make a few changes.
 
+## Tasks
+* come up with a look and feel
+* making wireflowish structure
+* making the first version of the design
