@@ -25,7 +25,7 @@ Today we needed to make a user scenario a design and add gulp to the boilerplate
 Design images v1
 </summary>
 Home
-![home-v1](https://user-images.githubusercontent.com/19706066/83003888-3c9b8480-a00f-11ea-84da-97cdcb47d0fd.png)
+![home-v1](https://user-images.githubusercontent.com/19706066/83005373-05c66e00-a011-11ea-854c-cff687155954.png)
 
 Overview
 ![overview-v1](https://user-images.githubusercontent.com/19706066/83004087-7e2c2f80-a00f-11ea-96a3-58a9811f3d2a.png)
