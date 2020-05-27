@@ -28,5 +28,5 @@ Home
 ![home-v1](https://user-images.githubusercontent.com/19706066/83005373-05c66e00-a011-11ea-854c-cff687155954.png)
 
 Overview
-![overview-v1](https://user-images.githubusercontent.com/19706066/83004087-7e2c2f80-a00f-11ea-96a3-58a9811f3d2a.png)
+![overview-v1](https://user-images.githubusercontent.com/19706066/83005524-2ee6fe80-a011-11ea-9dff-b6774d0b8e12.png)
 </details>
