@@ -1,3 +1,15 @@
 # Sprint 1
 ## Sprint goal
 > Create a basic OCR app that scans an image and tries to find the RVG code from the API. Use caching to save the API data to increase performance.
+
+# Monday
+Today we had a meeting with voorhoede, they pitched the project and gave us the information we needed in order to write a debriefing. 
+
+## Tasks
+* research tenserflow
+* meeting with peers to discuss tenserflow and ai implementations
+* helped with the debrief by discussing with Leroy
+* discuss code conventions and best practises with Leroy
+* setup boilerplate
+
+
