@@ -41,6 +41,7 @@ async function recognizeRVG(tesseract_worker) {
 }
 ```
 </details>
+
 # Tuesday
 * Code interview with Laurens
 * Discussed a implementation of ai improvement with Leroy
