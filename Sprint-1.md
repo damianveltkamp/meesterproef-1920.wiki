@@ -26,6 +26,9 @@ Home
 
 Overview
 ![overview-v1](https://user-images.githubusercontent.com/19706066/83005524-2ee6fe80-a011-11ea-9dff-b6774d0b8e12.png)
+
+Detail
+![detail-v1](https://user-images.githubusercontent.com/19706066/83250945-2295a980-a1a9-11ea-9af0-0e581eb77526.png)
 </details>
 
 # Wednesday
