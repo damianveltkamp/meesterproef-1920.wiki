@@ -6,7 +6,9 @@
 <details>
 <summary>Tesseract inside browser</summary>
 
-Previously we posted the image to the server and handled the character recognition there. This is way slower then just handeling it al in the browser. So i started reading about the possibility of implementing tesseract in the browser.
+Previously we posted the image to the server and handled the character recognition there. This is way slower then just handeling it al in the browser. So i started reading about the possibility of implementing tesseract in the browser. In the code below you see that i initialise the tesseract worker and i set its language to english. I then write a try catch block that will handle the recursiveness of this function.
+
+I feed the base 64 string to the worker and the worker gives me an array of words as output. I do several checks on this wordlist to determine if a code has been successfully recognised, if thats not the case i throw an error and the function calls itself.
 
 ```javascript
 async function recognizeRVG(tesseract_worker) {
