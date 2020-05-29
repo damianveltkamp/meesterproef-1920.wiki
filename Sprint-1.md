@@ -43,7 +43,8 @@ Detail
 
 <details>
 <summary>Creating snapshots from video</summary>
-`function createSnapshot(video) {
+`
+function createSnapshot(video) {
   const canvas = document.createElement('canvas'),
     context = canvas.getContext('2d')
 
@@ -60,7 +61,8 @@ Detail
     method: 'POST',
     body: form_data
   })
-}`
+}
+`
 </details>
 
 # Friday
