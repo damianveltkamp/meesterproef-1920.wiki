@@ -43,3 +43,5 @@ Overview
 * First implementation of tesseract
 
 ## Friday
+* Templating for medicine scanner page
+* Finalizing tesseract implementation for feedback on Monday
