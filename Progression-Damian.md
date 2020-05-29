@@ -31,3 +31,15 @@ Home
 Overview
 ![overview-v1](https://user-images.githubusercontent.com/19706066/83005524-2ee6fe80-a011-11ea-9dff-b6774d0b8e12.png)
 </details>
+
+## Wednesday
+* Build html template
+* Build css components
+
+## Thursday
+* Reading tesseract documentation
+* Testing tesseract ocr
+* Reading documentation about taking snapshots from camera live feed
+* First implementation of tesseract
+
+## Friday
