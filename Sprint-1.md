@@ -44,6 +44,9 @@ Detail
 <details>
 <summary>Creating snapshots from video</summary>
 
+To create a snapshot i used canvas to draw an image that returns a base 64 encoded string.
+After getting the base 64 encoded string i posted it to the server, on the server it saved the image in a temp folder.
+
 ```javascript
 function createSnapshot(video) {
   const canvas = document.createElement('canvas'),
