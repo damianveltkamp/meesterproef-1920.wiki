@@ -7,3 +7,5 @@
 # Sprint 2
 ## Sprint goal
 > Connect the ocr output to the data inside the api. And try to improve the ai technologie to give the user better results.
+
+[Sprint 2 documentation](https://github.com/damian1997/meesterproef-1920/wiki/Sprint-2)
