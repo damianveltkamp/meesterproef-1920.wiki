@@ -78,6 +78,25 @@ Recognizing RVG code flow
 * Algolia implementation for fast searching in api data
 * Readme update
 
+<details>
+<summary>Algolia implementation</summary>
+
+We decided to use the Algolia packages to search in our api data, we chose Algolia over Elasticsearch because the documentation was more clear and Algolia seems to give a faster response when you fire a search query.
+
+In the algolia dashboard you can upload a json file with all your data and specify which fields you want to have searchable. You can also push new entries into your index using their api.
+
+```javascript
+async function searchMedicine(suspected_code) {
+  const client = algoliasearch('EJEEPP9XOK', 'efe676cfc1248e7b10441ffbc76920cc')
+  const index = client.initIndex('dev_MEDICINE')
+  console.log(suspected_code)
+  index.search(suspected_code.code).then(({ hits }) => {
+    console.log(hits);
+  });
+}
+```
+</details>
+
 # Thursday
 * Removed pictures of myself from the github repository
 * Ajax implementation to fetch medicine cards according to the Algolia output
