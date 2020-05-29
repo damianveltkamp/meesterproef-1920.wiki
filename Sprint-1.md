@@ -91,3 +91,5 @@ function  writeSnapshot(base64_data, directory) {
 # Friday
 * Templating for medicine scanner page
 * Finalizing tesseract implementation for feedback on Monday
+
+In previous projects i started using ejs templating engine for express server, but this project we decided to make use of express handlebars. This is new for me so i had to learn the syntax and best practises for this templating engine.
