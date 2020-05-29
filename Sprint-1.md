@@ -40,10 +40,11 @@ Detail
 * Testing tesseract ocr
 * Reading documentation about taking snapshots from camera live feed
 * First implementation of tesseract
-`qwqqqqqqq`
+
 <details>
 <summary>Creating snapshots from video</summary>
 
+`qweqweqweqwe`
 </details>
 
 # Friday
