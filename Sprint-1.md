@@ -44,7 +44,26 @@ Detail
 <details>
 <summary>Creating snapshots from video</summary>
 
-`qweqweqweqwe`
+`
+function createSnapshot(video) {
+  const canvas = document.createElement('canvas'),
+    context = canvas.getContext('2d')
+
+  canvas.width = video.offsetWidth
+  canvas.height = video.offsetHeight
+  context.drawImage(video, 0 ,0, video.offsetWidth, video.offsetHeight)
+
+  const image_base64 = canvas.toDataURL('image/jpeg')
+
+  const form_data = new FormData()
+  form_data.append('file', image_base64)
+
+  fetch('/upload-snapshot', {
+    method: 'POST',
+    body: form_data
+  })
+}
+`
 </details>
 
 # Friday
