@@ -68,6 +68,8 @@ function createSnapshot(video) {
 }
 ```
 
+In order to receive the data on the server i needed to use the package multer, multer lets you send multipart form data to the server. In the function below you can see that i save the image in the temp folder using node fs.
+
 ```javascript
 exports.snapshot = function(req, res) {
   const base64_data = req.body.file.replace(/^data:image\/jpeg;base64,/, '');
