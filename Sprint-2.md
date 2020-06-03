@@ -101,5 +101,9 @@ async function searchMedicine(suspected_code) {
 * Removed pictures of myself from the github repository
 * Ajax implementation to fetch medicine cards according to the Algolia output
 * Implemented overview cards inside the scan medicine route
+
+# Friday
+* Meeting with Laurens to discuss our bucket system
+* Added loading state to scanner page
 * Implemented scanned text feedback with confidence score
 * Implemented loading state
