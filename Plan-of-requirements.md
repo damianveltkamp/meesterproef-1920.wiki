@@ -1,4 +1,3 @@
-## Plan of requirements
 In the plan of requirements we will show the shareholders, user and technical requirements for this project.
 
 ### Voorhoede requirements
