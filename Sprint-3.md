@@ -14,3 +14,6 @@
 # Thursday
 * Fixed overview page search functionality
 * Overview search styling
+
+# Friday
+* Showcasing current product to Frank
