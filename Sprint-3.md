@@ -7,3 +7,10 @@
 
 # Wednesday
 * Code review
+* ALgolia functionality in the backend
+* Offline page styling
+* Reset scanner functionality
+
+# Thursday
+* Fixed overview page search functionality
+* Overview search styling
