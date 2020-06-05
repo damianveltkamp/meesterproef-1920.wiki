@@ -13,6 +13,15 @@ Optional requirement(s)
 * Create a overview page where the user can do a manual search via a text box if the user has no camera
 
 ### Gebruiker
-
+Requirements:
+* Getting information about how to use the web application
+* Being able to retrieve data about my medicine in multiple ways
+* Being able to see the if the retrieved data is actually the correct data
+* Not having to wait a long time for the medicine data to be retrieved
+* Knowing what has been scanned with the camera and how accurate the scanned text is
 
 technische requirements
+* Search engine that handles all the normal search queries
+* Custom self build search engine that handles more complex search queries
+* Relational database that has clusters of medicines and clusters that look similar to each other based on string similarity
+* Optical character recognition package that handles the camera functionality
