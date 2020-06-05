@@ -17,3 +17,4 @@
 
 # Friday
 * Showcasing current product to Frank
+* Writing name recognition script
