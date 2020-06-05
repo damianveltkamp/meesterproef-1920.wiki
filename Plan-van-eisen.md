@@ -19,6 +19,8 @@ Requirements:
 * Being able to see the if the retrieved data is actually the correct data
 * Not having to wait a long time for the medicine data to be retrieved
 * Knowing what has been scanned with the camera and how accurate the scanned text is
+* If something goes wrong when retrieving the medicine data I want to be notified on what to do
+* If the medicine data is not complete I want to be notified of what data is missing
 
 ### Technical requirements
 * Search engine that handles all the normal search queries
