@@ -19,6 +19,7 @@ Web design
 PWA
 * Clientside en serverside rendering
 * Critical render path
+* Manifest.json
 
 RTW
 * Realtime scanner met instant resultaten
