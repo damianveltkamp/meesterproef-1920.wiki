@@ -44,8 +44,12 @@ WAFS
 |De code bevat geen syntaxfouten en is netjes opgemaakt.|Voorafgaande aan het project hebben Leroy en ik duidelijke afspraken gemaakt over benaming van variabelen en functies.|Code goed leesbaar houden.|
 |Code correct gescoped en opgedeeld in modules.|Door de code op te delen in modules en controllers en het gebruik maken van het MVC patroon.|Code base goed begrijpbaar te houden en minder bugs door het opdelen van je code in kleine stukken die individuele kleine taken afhandelen.|
 |Data ophalen, manipuleren en tonen.|Door gebruik te maken van Algolia service waar onze data staat gehost kunnen we snel medicijnen ophalen en vervolgens tonen aan de gebruiker.|Het gebruiken van Algolia verbeterd de performance aanzienlijk.|
+|Json data kan met een asynchrone request worden opgehaald uit een API.|Door een async request te versturen naar Algolia worden onze medicijnen opgehaald wanneer een rvg code gescand wordt.|Zodat code die niet van elkaar afhankelijk zijn alvast afgehandeld kunnen worden en code die belangrijk is voor de rest van het proces geawait kan worden.|
+|JSON data kan, al dan niet met een micro library, client side in de HTML worden gerenderd.|Bij de scanner wordt de gescande tekst clientside gerendered in een output container.|Dit is sneller om op de client te renderen en niet nog een post naar de server te maken.|
+|JSON data kan, minimaal met de methodes: map, filter en reduce worden gemanipuleerd.|.....|Om data te op te schonen en manipulatie op arrays van objecten te kunnen doen.|
 |Routing & states kunnen, al dan niet met een micro library, worden gemanaged.|Express routing.|Standaard eis van de opdracht om de applicatie op te delen in meerdere paginas|
 |De user flow is visueel gemaakt.|Door aan de hand van een flow chart te laten zien hoe de interactie met de app werkt.|Om goed in kaart te brengen wat de applicatie nou precies doet zonder dat je de hele code base hoeft te doorspitten|
 |De interface bevat feedback naar de gebruiker op het moment dat er gewacht moet worden op het laden van data.|Tonen van een loading state wanneer er data bij Algolia wordt opgevraagd.|Om aan de gebruiker duidelijk maken dat er iets geladen wordt en dat de applicatie dit aan het verwerken is.|
+
 
 
