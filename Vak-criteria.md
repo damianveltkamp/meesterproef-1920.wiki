@@ -30,3 +30,10 @@ Browser tech
 * Toegankelijkheid voor iedereen met een goede experience
 * Progressive enhancements
 * Feature detection
+
+## Vak criteria
+CSS
+| Wat        | Hoe           | Waarom  |
+| ------------- |-------------| -----|
+|You show an understanding of enhancing different types of interaction through css.|Toevoegen van interactie door middel van hover en focus states op elementen.|Duidelijkheid scheppen met welke elementen ge√Ønteracteerd kan worden en welke elementen statisch zijn.|
+
