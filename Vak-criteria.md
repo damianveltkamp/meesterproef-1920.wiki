@@ -1,4 +1,3 @@
-## Vak criteria
 CSS
 | Wat        | Hoe           | Waarom  |
 | ------------- |-------------| -----|
@@ -32,12 +31,12 @@ WAFS
 
 ## RTW
 | Wat        | Hoe           | Waarom  |
-| ------------- |-------------| -----||
+| ------------- |-------------| -----|
 |Realtime scannen van medicijn doosje.|Door gebruik te maken van een video stream en die om te zetten naar een base64 string kan er realtime data opgehaalt worden over een medicijn.|Zodat de gebruiker niet elke keer opnieuw een plaatje hoeft te uploaden maar gewoon het doosje voor de camera kan houden.|
 
 ## Browser tech
 | Wat        | Hoe           | Waarom  |
-| ------------- |-------------| -----||
+| ------------- |-------------| -----|
 |Student kan de core functionaliteit van een use case doorgronden.|Door samen goed te overleggen wat de app in zijn minst uitgewerkte vorm moet kunnen om nuttig te zijn voor de gebruiker, en om te kijken naar hoe we dit voor iedereen toegankelijk krijgen.|Om voor iedereen minstens de core functionaliteit werkend te krijgen is de app voor iedereen nuttig.|
 |Toegankelijkheid voor iedereen met een goede experience.|Door eerst de app uit te werken in een bare bone constructie waarin het werkt zonder clientside javascript en vervolgens enhancements toe te voegen.|Zodat iedereen de app kan gebruiken.|
 |Progressive enhancements.|Door de gebruiker medicijnen te laten scannen wanneer javascript aan staat, de gebruiker hoeft dan niet meer de normale input te gebruiken maar heeft nu keuze uit de 2 manieren.|Om de ervaring te verbeteren.|
