@@ -2,6 +2,7 @@
 For the logo we tried to implement a scanning like effect and make it look like a capturing device, we did this by putting bounding box corners
 around the name of our application that indicates that its being captured by a camera. To mimic a scanning effect we started playing around with
 putting a white bar over the words to make it look like a scanning bar. We had to make sure the text was still readable so we tried some variations with different positions of the white bar.
+In our first iteration we put the bar over the middle part of the E, this made it look like Mcdscan. We decided that it was best to put the bar a bit lower so the user is able to see all the characters clearly.
 
 <details>
 <summary>Final logo and favicon</summary>
