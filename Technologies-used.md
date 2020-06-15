@@ -1,8 +1,8 @@
 ### Technologies used
-#### Algoliasearch
+__Algoliasearch__
 
 Used for basic search functionality, implemented inside the overview page and scanner page when scanning registration number.
-
+##
 __Express__
 
 Used as our node backend server.
