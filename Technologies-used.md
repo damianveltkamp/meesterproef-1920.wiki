@@ -1,7 +1,7 @@
 ### Technologies used
 __Algoliasearch__
 
-Used for basic search functionality, implemented inside the overview page and scanner page when scanning registration number.
+Used for search functionality, implemented inside the overview page and scanner page when scanning registration number.
 ##
 __Express__
 
