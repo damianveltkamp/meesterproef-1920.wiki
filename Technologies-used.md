@@ -17,7 +17,7 @@ Used to compile html templates to send as response value.
 ##
 __Mongodb__
 
-Used as our databse where we store medicines and compile medicines into clusters.
+Used as our database where we store medicines and compile medicines into clusters.
 ##
 __Mongoose__
 
