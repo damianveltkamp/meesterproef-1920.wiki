@@ -1,5 +1,5 @@
 ### Technologies used
-__Algoliasearch__
+#### Algoliasearch
 
 Used for basic search functionality, implemented inside the overview page and scanner page when scanning registration number.
 
