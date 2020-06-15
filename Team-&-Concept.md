@@ -11,7 +11,7 @@ from our dataset.
 
 ### Screens
 
-**Home screen**
+__Home screen__
 Based on the requirements we knew we had to have at least 2 kinds of inputs in order to be able to say that everyone can use the application to find their medicine.
 The main way of searching for your medicine would be scanning the medicine box either for the registration number or the name of the medicine, but not everyone has a
 camera on their device so we decided to also implement a manual search that uses a text box. On the home page we tell the user the different ways of retrieving their
