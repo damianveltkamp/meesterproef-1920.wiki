@@ -19,7 +19,7 @@ __Mongodb__
 
 Used as our databse where we store medicines and compile medicines into clusters.
 ##
-__Mongoose (wrapper for mongo functionality, object modeling tool)__
+__Mongoose__
 
 Used to do object modeling for our mongo databse.
 ##
