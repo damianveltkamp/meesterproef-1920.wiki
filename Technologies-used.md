@@ -21,7 +21,7 @@ Used as our database where we store medicines and compile medicines into cluster
 ##
 __Mongoose__
 
-Used to do object modeling for our mongo databse.
+Used to do object modeling for our mongo database.
 ##
 __String similarity__
 
