@@ -39,6 +39,8 @@ De boilerplate was ook door middel van het MVC (Model view controller) model opg
 Nadat ik klaar was met het opzetten van de boilerplate en we klaar waren met het schrijven van de boilerplate zei [Leroy](https://github.com/SqueezyDough) dat hij liever express handlebars wou gebruiken als templating engine,
 hij had hier meer ervaring mee en zou dit de volgende dag implementeren in de biolerplate. Ook had hij meer ervaring met Gulp en zou dit ook implementeren aangezien ik alleen ervaring had met webpack.
 
+-----
+
 ## Tuesday
 Vandaag moesten we een user scenario schrijven en een design maken voor de eerste versie van de UI (user interface). Ook kregen we feedback op onze debriefing en verwerkte de opmerkingen van de opdrachtgever.
 
@@ -47,14 +49,14 @@ Vandaag moesten we een user scenario schrijven en een design maken voor de eerst
 * making wireflowish structure
 * making the first version of the design
 
+##
+
 #### Design / wireframe
 Vandaag begon ik met het werken aan een eerste wireframe/design zodat we konden gaan beginnen met bouwen en al iets konden laten zien qua ui tijdens de bespreken met de opdrachtgever aankomende maandag.
 Een van de design keuzes die tijdens het gehele project gehanteerd is is de gestippelde achtergrond, we zijn hier op gekomen omdat op medicijnen doosjes altijd braille staat voor mensen die blind zijn en wij onze applicatie zo toegankelijk mogelijk wouden maken leek ons dit een goed idee.
 
 <details>
-<summary>
-Design images v1
-</summary>
+<summary>Design images v1</summary>
 Home
 
 ![home-v1](https://user-images.githubusercontent.com/19706066/83005373-05c66e00-a011-11ea-854c-cff687155954.png)
@@ -66,12 +68,16 @@ Detail
 ![detail-v1](https://user-images.githubusercontent.com/19706066/83250945-2295a980-a1a9-11ea-9af0-0e581eb77526.png)
 </details>
 
+-----
+
 ## Wednesday
 Vandaag ben ik bezig gegaan met het schrijven van de html en het maken van scss componenten.
 
 ### Taks
 * Build html template
 * Build scss components
+
+##
 
 #### HTML
 Ik begon met het maken van de home page zodat we deze konden laten zien tijdens de meeting die voor maandag op de planning stond, dit was niet al te veel werk en was best snel gefixt.
@@ -88,6 +94,8 @@ dat je dit door middel van svg patronen kon oplossen, ik vond een handig [artike
   </svg>
 </div >
 ```
+
+##
 
 #### SCSS
 Na het schrijven van de html ben ik aan de slag gegaan met de basic scss implementatie, dan moet je denken aan het opzetten van variabelen en standaard element styling zodat dit consistent blijft over de gehele applicatie.
@@ -112,6 +120,8 @@ Voorbeeld van hoe
 ```
 </details>
 
+-----
+
 ## Thursday
 Vandaag ga ik mij meer verdiepen in de OCR techniek van tesseract en ga hier een eerste setup van maken.
 
@@ -120,6 +130,8 @@ Vandaag ga ik mij meer verdiepen in de OCR techniek van tesseract en ga hier een
 * Testing tesseract ocr
 * Reading documentation about taking snapshots from camera live feed
 * First implementation of tesseract
+
+##
 
 #### Snapshots maken van live camera feed
 
@@ -171,6 +183,8 @@ function  writeSnapshot(base64_data, directory) {
 ```
 </details>
 
+##
+
 #### Tesseract
 Tijdens het zoeken naar een OCR library kwamen we terecht op node tesseract. We zijn begonnen met het lezen van de documentatie en zagen dat de implementatie van de OCR zelf niet echt heel lastig zou worden.
 
@@ -196,6 +210,8 @@ export default function recogniseText(image_path) {
 ```
 </details>
 
+-----
+
 ## Friday
 Vandaag ging ik aan de slag met het schrijven van de template voor de medicijn scanner pagina. Ook namen we vandaag de tijd om de implementatie van tesseract te finaliseren voor de meeting voor maandag.
 
@@ -203,9 +219,13 @@ Vandaag ging ik aan de slag met het schrijven van de template voor de medicijn s
 * Templating for medicine scanner page
 * Finalizing tesseract implementation for feedback on Monday
 
+##
+
 #### Express handlebars
 Tijdens het schrijven van de template voor de medicijn scanner pagina moest ik voor het eerst aan de slag met express handlebars, daarom heb ik eerst de documentatie gelezen en heb ik de basics geleerd.
 De syntax was 10x duidelijker dan de ejs syntax die ik gewend was te gebruiken dus ik had het vrijwel gelijk onder de knie.
+
+##
 
 #### Tesseract finaliseren
 Aan het einde van de dag had ik het voor elkaar gekregen om via de ocr een rvg nummer te kunnen detecteren en die te kunnen loggen in de console.
