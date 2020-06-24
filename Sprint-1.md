@@ -10,7 +10,7 @@ Vandaag hadden we de eerste meeting met de Voorhoede, ze pitchte het project aan
 
 ##
 
-#### Tenserflow
+### Tenserflow
 Gedurende het project wouden we de focus leggen op AI (artificial intelligence), na te zoeken op google naar libraries hiervoor kwamen we op Tenserflow.
 Tenserflow is een open source platvorm dat vaak wordt gebruikt voor machine learning projecten omdat tenserflow veel tools, een grote community en een grote library heeft.
 Echter kwamen we na een uur research erachter dat tenserflow zeer hoog gegrepen was voor het project, ook wisten we dat als we voor deze richting zouden kiezen we qua rubrics niet veel boxes zouden aan kunnen vinken en dus het project niet zouden halen.
@@ -18,14 +18,14 @@ We hebben onze bevindingen nog besproken met de overige teams die hetzelfde proj
 
 ##
 
-#### Code conventions
+### Code conventions
 Voordat we zouden beginnen met het schrijven van code hebben ik en [Leroy](https://github.com/SqueezyDough) eerst wat afspraken gemaakt omtrent code conventions.
 We hebben ervoor gekozen om de namen van variabelen doormiddel van snake_case te schrijven en de functie declaraties door middel van cammelCase, deze keuzen hebben we gemaakt zodat het duidelijk is wat een variabele is en wat een functie call is.
 Constante variabelen waarvan de inhoud nooit veranders, denk aan een api url 'https://url.com' gingen we in volledige capitalen schrijven.
 
 ##
 
-#### Boilerplate
+### Boilerplate
 Ik heb de eerste bare bone boilerplate opgezet terwijl ik samen met [Leroy](https://github.com/SqueezyDough) de debrief aan het bespreken waren.
 De eerste opzet van de boilerplate maakte gebruik van de volgende technieken
 
@@ -51,7 +51,7 @@ Vandaag moesten we een user scenario schrijven en een design maken voor de eerst
 
 ##
 
-#### Design / wireframe
+### Design / wireframe
 Vandaag begon ik met het werken aan een eerste wireframe/design zodat we konden gaan beginnen met bouwen en al iets konden laten zien qua ui tijdens de bespreken met de opdrachtgever aankomende maandag.
 Een van de design keuzes die tijdens het gehele project gehanteerd is is de gestippelde achtergrond, we zijn hier op gekomen omdat op medicijnen doosjes altijd braille staat voor mensen die blind zijn en wij onze applicatie zo toegankelijk mogelijk wouden maken leek ons dit een goed idee.
 
@@ -79,7 +79,7 @@ Vandaag ben ik bezig gegaan met het schrijven van de html en het maken van scss 
 
 ##
 
-#### HTML
+### HTML
 Ik begon met het maken van de home page zodat we deze konden laten zien tijdens de meeting die voor maandag op de planning stond, dit was niet al te veel werk en was best snel gefixt.
 Het enige waar ik een beetje research naar heb moeten doen is hoe ik het best de gestippelde achtergrond kon gaan fixen. Na te hebben gezocht naar een oplossing voor dit probleem kwam ik erachter
 dat je dit door middel van svg patronen kon oplossen, ik vond een handig [artikel op css tricks](https://css-tricks.com/snippets/svg/svg-patterns/) die precies uitlegt hoe dit werkt en hoe je dit zelf kan toepassen.
@@ -97,7 +97,7 @@ dat je dit door middel van svg patronen kon oplossen, ik vond een handig [artike
 
 ##
 
-#### SCSS
+### SCSS
 Na het schrijven van de html ben ik aan de slag gegaan met de basic scss implementatie, dan moet je denken aan het opzetten van variabelen en standaard element styling zodat dit consistent blijft over de gehele applicatie.
 Ik heb geprobeerd alles zo modulair mogelijk te schrijven, dit omdat het dan heel duidelijk is welke scss bij welke pagina's en componenten hoort. Ook hebben we ervoor gekozen om de Bem notatie te gebruiken,
 dit is de block, element en modifier notatie. Een block is een op zich staande entiteit die betekenis heeft van zichzelf, een element is onderdeel van een block maar heeft op zich geen betekenis en een modifier is een flag op een block of element dat de opmaak verandert.
@@ -133,7 +133,7 @@ Vandaag ga ik mij meer verdiepen in de OCR techniek van tesseract en ga hier een
 
 ##
 
-#### Snapshots maken van live camera feed
+### Snapshots maken van live camera feed
 
 <details>
 <summary>Snapshot maken van live video</summary>
@@ -185,7 +185,7 @@ function  writeSnapshot(base64_data, directory) {
 
 ##
 
-#### Tesseract
+### Tesseract
 Tijdens het zoeken naar een OCR library kwamen we terecht op node tesseract. We zijn begonnen met het lezen van de documentatie en zagen dat de implementatie van de OCR zelf niet echt heel lastig zou worden.
 
 <details>
@@ -221,13 +221,13 @@ Vandaag ging ik aan de slag met het schrijven van de template voor de medicijn s
 
 ##
 
-#### Express handlebars
+### Express handlebars
 Tijdens het schrijven van de template voor de medicijn scanner pagina moest ik voor het eerst aan de slag met express handlebars, daarom heb ik eerst de documentatie gelezen en heb ik de basics geleerd.
 De syntax was 10x duidelijker dan de ejs syntax die ik gewend was te gebruiken dus ik had het vrijwel gelijk onder de knie.
 
 ##
 
-#### Tesseract finaliseren
+### Tesseract finaliseren
 Aan het einde van de dag had ik het voor elkaar gekregen om via de ocr een rvg nummer te kunnen detecteren en die te kunnen loggen in de console.
 
 <details>
