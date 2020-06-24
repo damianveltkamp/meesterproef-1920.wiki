@@ -8,16 +8,22 @@ Vandaag hadden we de eerste meeting met de Voorhoede, ze pitchte het project aan
 * discuss code conventions and best practises with Leroy
 * setup boilerplate
 
+##
+
 #### Tenserflow
 Gedurende het project wouden we de focus leggen op AI (artificial intelligence), na te zoeken op google naar libraries hiervoor kwamen we op Tenserflow.
 Tenserflow is een open source platvorm dat vaak wordt gebruikt voor machine learning projecten omdat tenserflow veel tools, een grote community en een grote library heeft.
 Echter kwamen we na een uur research erachter dat tenserflow zeer hoog gegrepen was voor het project, ook wisten we dat als we voor deze richting zouden kiezen we qua rubrics niet veel boxes zouden aan kunnen vinken en dus het project niet zouden halen.
 We hebben onze bevindingen nog besproken met de overige teams die hetzelfde project deden en zijn tot de conclusie gekomen dat we beter voor een OCR (optical character recognition) implementatie konden gaan.
 
+##
+
 #### Code conventions
 Voordat we zouden beginnen met het schrijven van code hebben ik en [Leroy](https://github.com/SqueezyDough) eerst wat afspraken gemaakt omtrent code conventions.
 We hebben ervoor gekozen om de namen van variabelen doormiddel van snake_case te schrijven en de functie declaraties door middel van cammelCase, deze keuzen hebben we gemaakt zodat het duidelijk is wat een variabele is en wat een functie call is.
 Constante variabelen waarvan de inhoud nooit veranders, denk aan een api url 'https://url.com' gingen we in volledige capitalen schrijven.
+
+##
 
 #### Boilerplate
 Ik heb de eerste bare bone boilerplate opgezet terwijl ik samen met [Leroy](https://github.com/SqueezyDough) de debrief aan het bespreken waren.
