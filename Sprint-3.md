@@ -20,17 +20,17 @@ Onze applicatie hebben we medscan genoemd en de naam ging ik in het logo verwerk
 
 In onderstaande afbeelding is te zien hoe ik het scanner effect in het woord medscan heb verwerkt echter voelt dit nog vrij kaal.
 
-TODO LOGO NO CORNERS
+![logo-no-corners](https://user-images.githubusercontent.com/19706066/86114498-e7013e80-baca-11ea-8d1f-8a2b0296aa9e.png)
 
 Ik heb er voor gekozen om het capturen van een afbeelding in het logo te verwerken door er een focus frame omheen te plaatsen.
 
-TODO LOGO VOLLEDIG
+![logo](https://user-images.githubusercontent.com/19706066/86114504-e9639880-baca-11ea-8352-7956e1067a3c.png)
 
 #### Favicon
 Voor de applicatie moest wel nog een favicon gemaakt worden, aangezien je voor een favicon niet veel plek beschikbaar hebt moest in het design voor onze favicon niet zo veel gebeuren.
 Ik heb er dus voor gekozen om al het onnodige te verwijderen uit het logo en alleen de letter M te gebruiken en deze groot neer te zetten zodat het nog leesbaar is in de browser header.
 
-TODO LOGO FAVICON
+![favicon](https://user-images.githubusercontent.com/19706066/86114490-e49ee480-baca-11ea-8205-2da0344c30fe.png)
 
 ##
 
@@ -174,7 +174,7 @@ en een pagina opvraagt die de service worker niet heeft gecashed.
 <details>
 <summary>Offline pagina</summary>
 
-TODO OFFLINE PAGE IMAGE
+![offline-page](https://user-images.githubusercontent.com/19706066/86114464-db157c80-baca-11ea-8fc2-7f485110f790.png)
 </details>
 
 ##
