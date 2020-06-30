@@ -140,5 +140,5 @@ We hebben ervoor gekozen om het hoofd woord een groene background te geven en he
 <details>
 <summary>OCR output additionele woorden</summary>
 
-TODO IMAGE OCR OUTPUT ADDITIONAL WORDS
+![additionele-woorden-output](https://user-images.githubusercontent.com/19706066/86118336-ec618780-bad0-11ea-9eeb-3929d8969e16.png)
 </details>
