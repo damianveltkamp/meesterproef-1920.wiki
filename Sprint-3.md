@@ -366,32 +366,3 @@ function nameDetectionHandler(result) {
     })
 }
 ```
-
-In onderstaande stuk code is te zien hoe ik de database search functionaliteit op de server afhandel. Eerst worden alle clusters opgehaald en schoon ik het object op door alleen de identifier terug te sturen.
-Vervolgens zoek ik de best matchende woorden en clusters door middel van het pakketje string similarity en haal ik het cluster dat het beste overeenkomt met een van de hoog scorende woorden op en stuur deze terug naar de client.
-```javascript
-exports.databaseSearch = async (req, res) => {
-  const all_clusters = await clusters_controller.all()
-  const all_cluster_strings = all_clusters.map(cluster => {
-    return cluster.identifier
-  })
-
-  const all_best_matches = await req.body.map(entry => {
-    const {text, confidence} = entry
-    const matches = string_similarity.findBestMatch(text, all_cluster_strings)
-
-    return matches.bestMatch
-  })
-
-  const most_likely_clusters = await all_best_matches.map(async match => {
-    const most_likely_cluster = await clusters_controller.findByIdentifier(match.target)
-    return { rating: match.rating, cluster: most_likely_cluster}
-  })
-
-  Promise.all(most_likely_clusters)
-    .then(clusters => {
-      console.log(clusters[0].cluster)
-      res.send(clusters)
-    })
-}
-```
