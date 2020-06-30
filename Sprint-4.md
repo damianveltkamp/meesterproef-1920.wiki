@@ -96,3 +96,49 @@ om voor de opdrachtgever een beter beeld van de functionaliteit te geven.
 ### Taken
 * Name recognition script retrieving medicine's
 * Name recognition script additional words filtering for better results
+
+### Additionele woorden filter
+Momenteel wordt er alleen op 1 hoofd woord uit de OCR gezocht, dit zijn de woorden met een hoge confidence score en die met string similarity een hoge rating krijgen.
+Echter kan er met de wat lager scorende woorden ook nog wat gedaan worden om de output naar de gebruiker te verbeteren.
+
+In onderstaande code is te zien dat de medicijnen de we gevonden hebben uit het cluster dat het meest overeen komt met de OCR output nogmaals gefilterd word, maar dit keer op de additionele woorden.
+Het kan namelijk zijn dat de OCR strepsils met een zekerheid van 90% heeft gescaned maar het woord honing met een zekerheid van 45%. Het woord honing komt dan niet door onze filter heen en wordt niet toegepast
+in de eerste filter terwijl honing wel het resultaat kan verbeteren.
+
+Er word hier ook door middel van string similarity gekeken of er woorden met elkaar overeen komen en het medicijn met de hoogste score wordt terug gestuurd naar de gebruiker.
+```javascript
+function additionalWordsFilter(medicines, additional_words) {
+  const medicines_and_matched_rating = medicines.map(medicine => {
+    if(additional_words.length > 1) {
+      const matches = string_similarity.findBestMatch(medicine.title, additional_words)
+      return {medicine: medicine, match: matches.bestMatch}
+    } else {
+      const matches = string_similarity.compareTwoStrings(medicine.title, additional_words[0])
+      return {medicine: medicine, match: matches}
+    }
+  })
+
+  const highest_rated_medicine = medicines_and_matched_rating.reduce(function(prev, current) {
+    return (prev.match.rating > current.match.rating) ? prev : current
+  })
+  
+  return {match: highest_rated_medicine.medicine, matched_on_additional: highest_rated_medicine.match.target}
+}
+```
+
+## Donderdag
+
+### Taken
+* Additionele woorden output laten zien aan gebruiker
+
+### Additionele woorden output
+Nu de functionaliteit voor het extra filteren door middel van additionele woorden geschreven is moet de gebruiker te zien krijgen op welke woorden nou precies gezocht is en welk woord het hoofd woord
+en welk woord het additionele woord is.
+
+We hebben ervoor gekozen om het hoofd woord een groene background te geven en het additionele woord een grijze achtergrond om de importance aan de hand van de kleur duidelijk te maken aan de gebruiker.
+
+<details>
+<summary>OCR output additionele woorden</summary>
+
+TODO IMAGE OCR OUTPUT ADDITIONAL WORDS
+</details>
