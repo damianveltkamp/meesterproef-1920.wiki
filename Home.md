@@ -1,1 +1,1 @@
-It's a wiki
+It's a wiki, written with blood, sweat and a lot of tears.
