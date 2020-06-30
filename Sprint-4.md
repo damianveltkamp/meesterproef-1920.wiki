@@ -57,7 +57,7 @@ Ook heb ik vandaag de styling van de scanner gefixt en heb ik de introductie tek
 <details>
 <summary>Scanner template</summary>
 
-TODO SCANNER TEMPLATE
+![scanner-templating](https://user-images.githubusercontent.com/19706066/86118421-0dc27380-bad1-11ea-8a6b-986c54cdf7c4.png)
 </details>
 
 ##
