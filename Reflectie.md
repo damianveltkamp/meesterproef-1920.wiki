@@ -1,7 +1,7 @@
 CSS
 | Wat        | Hoe           | Waarom  |
 | ------------- |-------------| -----|
-|You show an understanding of enhancing different types of interaction through css.|Toevoegen van interactie door middel van hover en focus states op elementen.|Duidelijkheid scheppen met welke elementen ge√Ønteracteerd kan worden en welke elementen statisch zijn.|
+|You show an understanding of enhancing different types of interaction through css.|Toevoegen van interactie door middel van hover en focus states op elementen.|Duidelijkheid scheppen met welke elementen geinteracteerd kan worden en welke elementen statisch zijn.|
 |You can show that you can use the cascade, inheritance and specifitiy in your project.|We hebben voor dit project de css opgedeeld in componenten en geprobeerd om de css op een dusdanige manier te schrijven zodat de code herbruikbaar is. Samen met Leroy hebben we ervoor gekozen om de BEM conventie te gebruiken (Block, Element & Modifier).|Wij hebben hiervoor gekozen omdat dit het meest overzichtelijk is en je door goeie benaming gelijk weet waar je moet zoeken naar bepaalde styling voor een element.|
 
 WAFS
